@@ -1,15 +1,15 @@
 {
   "favorable": {
-    "XAUUSD": false,
-    "XAUEUR": false,
+    "XAUUSD": true,
+    "XAUEUR": true,
     "BRENT": false,
     "WTI": false,
-    "EURUSD": false,
+    "EURUSD": true,
     "USDJPY": false,
     "US500": false,
     "US30": false,
     "US100": false,
     "GER40": false
   },
-  "updated": "2026-12-04T13:35:50.488560+00:00"
+  "updated": "2026-12-04T21:37:38.968028+00:00"
 }
