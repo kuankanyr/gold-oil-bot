@@ -4,12 +4,12 @@
     "XAUEUR": false,
     "BRENT": false,
     "WTI": false,
-    "EURUSD": false,
-    "USDJPY": true,
+    "EURUSD": true,
+    "USDJPY": false,
     "US500": false,
     "US30": false,
     "US100": false,
     "GER40": false
   },
-  "updated": "2026-12-08T04:57:38.410724+00:00"
+  "updated": "2026-12-08T16:31:29.890986+00:00"
 }
