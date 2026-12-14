@@ -5,11 +5,11 @@
     "BRENT": false,
     "WTI": false,
     "EURUSD": true,
-    "USDJPY": true,
+    "USDJPY": false,
     "US500": false,
     "US30": false,
     "US100": false,
     "GER40": false
   },
-  "updated": "2026-12-13T13:10:00.229291+00:00"
+  "updated": "2026-12-14T04:32:55.572875+00:00"
 }
